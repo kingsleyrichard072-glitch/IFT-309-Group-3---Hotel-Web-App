@@ -13,26 +13,19 @@
 <body>
 
   <header class="site-header">
-         <!-- Navigation Bar -->
-    
-        <nav class="navbar">
-            <a href="rooms.html" class="logo">AUREVIA</a>
-
-            <ul class="nav-links">
-                <li><a href="index.php">HOME</a></li>
-                <li><a href="about.html">ABOUT US</a></li>
-                <li><a href="rooms.html" class="active">SERVICES</a></li>
-                <li><a href="bookings.html">BOOKINGS</a></li>
-                <li><a href="contact.php">CONTACT US</a></li>
-            </ul>
-            <a href="booking.html" class="nav-book">Book Now</a>
-        </nav>
-
-
-      </div>
-      </div>
-      <img class="site-header__rule" src="assets/divider.svg" alt="">
-    </header>
+  <a class="brand" href="index.html" aria-label="Aurevia Hotel home">
+    <span class="brand-mark">A</span><span class="brand-name">AUREVIA<span>HOTEL</span></span>
+  </a>
+  <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false"><span></span><span></span></button>
+  <nav class="main-nav" aria-label="Main navigation">
+    <a href="index.html" data-page="index">Home</a>
+    <a href="about.html" data-page="about">About</a>
+    <a href="rooms.html" data-page="rooms">Rooms &amp; Services</a>
+    <a href="bookings.html" data-page="about">Booking</a>
+    <a href="contact.html" data-page="contact">Contact</a>
+    <a class="nav-cta" href="booking.html">Book an Enquiry <span>↗</span></a>
+  </nav>
+</header>
 
     <main>
       <section class="intro">
@@ -167,6 +160,19 @@
     </main>
 
   </div>
+
+  <footer class="site-footer">
+  <div class="footer-main">
+    <div class="footer-brand">
+      <a class="brand brand-light" href="index.html"><span class="brand-mark">A</span><span class="brand-name">AUREVIA<span>HOTEL</span></span></a>
+      <p>A considered stay, shaped around comfort. Discover a welcoming space to pause, recharge and feel at ease.</p>
+    </div>
+    <div><h3>Explore</h3><a href="index.html">Home</a><a href="about.html">Our Story</a><a href="rooms.html">Rooms &amp; Services</a><a href="booking.html">Booking Enquiry</a></div>
+    <div><h3>Get in touch</h3><p>[INSERT HOTEL PHONE NUMBER]</p><p>[INSERT HOTEL EMAIL]</p><p>[INSERT HOTEL ADDRESS]</p></div>
+    <div><h3>Follow Aurevia</h3><a href="#" aria-label="Instagram link">Instagram ↗</a><a href="#" aria-label="Facebook link">Facebook ↗</a></div>
+  </div>
+  <div class="footer-bottom"><span>© <span class="current-year"></span> Aurevia Hotel. All rights reserved.</span><span>Comfort, thoughtfully considered.</span></div>
+</footer>
 
   <script src="booking.js"></script>
 
