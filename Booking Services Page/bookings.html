@@ -7,7 +7,8 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,300;0,400;0,700;1,300;1,400&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="bookings.css">
+  <link rel="stylesheet" href="bookings.js">
 </head>
 <body>
 
@@ -29,25 +30,141 @@
 
 
       </div>
-    </div>
-    <hr class="header-line">
-  </header>
-
-  <main>
-    <section class="hero">
-      <h1 class="hero-title">Your Stay <em>Starts Here</em></h1>
-      <p class="hero-text">Tell us what you need, explore accommodation options that suit your preferences and budget, and let our team help you plan a comfortable stay at Aurevia Hote</p>
-    </section>
-
-    <section class="feature">
-      <div class="feature-card">
-        <div class="feature-content">
-          <h2 class="feature-title">Your Stay <em>Starts Here</em></h2>
-          <p class="feature-text">Tell us what you need, explore accommodation options that suit your preferences and budget, and let our team help you plan a comfortable stay at Aurevia Hote</p>
-        </div>
       </div>
-    </section>
-  </main>
+      <img class="site-header__rule" src="assets/divider.svg" alt="">
+    </header>
+
+    <main>
+      <section class="intro">
+        <h1 class="intro__title">Your Stay at <em>Aurevia</em> Starts Right Here</h1>
+        <p class="intro__text">Tell us what you need, explore accommodation options that suit your preferences and budget, and let our team help you plan a comfortable stay at Aurevia Hote</p>
+      </section>
+
+      <section class="booking" id="booking" aria-label="Booking enquiry">
+        <div class="booking__bg">
+          <img src="assets/hero-bg.jpg" alt="">
+        </div>
+
+        <form class="booking-form" id="enquiry-form" action="#" method="post">
+          <div class="booking-form__fields">
+
+            <div class="field">
+              <label class="field__label" for="first-name">First Name</label>
+              <div class="control">
+                <input class="control__input" id="first-name" name="firstName" type="text" placeholder="Your first name" autocomplete="given-name">
+              </div>
+            </div>
+
+            <div class="field">
+              <label class="field__label" for="last-name">Last Name</label>
+              <div class="control">
+                <input class="control__input" id="last-name" name="lastName" type="text" placeholder="Your last name" autocomplete="family-name">
+              </div>
+            </div>
+
+            <div class="field">
+              <label class="field__label" for="email">Email Address</label>
+              <div class="control">
+                <input class="control__input" id="email" name="email" type="email" placeholder="Enter your email address" autocomplete="email">
+              </div>
+            </div>
+
+            <div class="field">
+              <label class="field__label" for="phone">Phone Number</label>
+              <div class="control">
+                <input class="control__input" id="phone" name="phone" type="tel" placeholder="000 0000 0000" autocomplete="tel">
+              </div>
+            </div>
+
+            <div class="field">
+              <label class="field__label" for="arrival">Arrival Date</label>
+              <div class="control">
+                <input class="control__input" id="arrival" name="arrivalDate" type="text" placeholder="dd/mm/yyyy" inputmode="numeric">
+                <span class="icon icon--calendar" aria-hidden="true"><img src="assets/icon-calendar.svg" alt=""></span>
+              </div>
+            </div>
+
+            <div class="field">
+              <label class="field__label" for="departure">Departure Date</label>
+              <div class="control">
+                <input class="control__input" id="departure" name="departureDate" type="text" placeholder="dd/mm/yyyy" inputmode="numeric">
+                <span class="icon icon--calendar" aria-hidden="true"><img src="assets/icon-calendar.svg" alt=""></span>
+              </div>
+            </div>
+
+            <div class="field">
+              <span class="field__label" id="room-type-label">Room Type</span>
+              <div class="rooms" role="radiogroup" aria-labelledby="room-type-label">
+
+                <label class="room">
+                  <input class="room__input" type="radio" name="roomType" value="king-suite-1">
+                  <span class="room__media"><span class="room__crop"><img src="assets/room-1.png" alt=""></span></span>
+                  <span class="room__name">King Suite</span>
+                </label>
+
+                <label class="room">
+                  <input class="room__input" type="radio" name="roomType" value="king-suite-2">
+                  <span class="room__media"><span class="room__crop"><img src="assets/room-2.png" alt=""></span></span>
+                  <span class="room__name">King Suite</span>
+                </label>
+
+                <label class="room">
+                  <input class="room__input" type="radio" name="roomType" value="king-suite-3">
+                  <span class="room__media"><span class="room__crop"><img src="assets/room-3.png" alt=""></span></span>
+                  <span class="room__name">King Suite</span>
+                </label>
+
+                <label class="room">
+                  <input class="room__input" type="radio" name="roomType" value="king-suite-4">
+                  <span class="room__media"><span class="room__crop"><img src="assets/room-4.png" alt=""></span></span>
+                  <span class="room__name">King Suite</span>
+                </label>
+
+              </div>
+            </div>
+
+            <div class="field">
+              <span class="field__label" id="guests-label">Number of guests</span>
+              <div class="select" data-select>
+                <button class="control select__control" type="button" aria-haspopup="listbox" aria-expanded="false" aria-labelledby="guests-label guests-value">
+                  <span class="select__value" id="guests-value">Number of guests</span>
+                  <span class="icon icon--dropdown" aria-hidden="true"><img src="assets/icon-dropdown.svg" alt=""></span>
+                </button>
+                <ul class="select__list" role="listbox" aria-labelledby="guests-label" hidden>
+                  <li class="select__option" role="option" tabindex="-1" aria-selected="false" data-value="1">1 Guests</li>
+                  <li class="select__option" role="option" tabindex="-1" aria-selected="false" data-value="2">2 Guests</li>
+                  <li class="select__option" role="option" tabindex="-1" aria-selected="false" data-value="3">3 Guests</li>
+                  <li class="select__option" role="option" tabindex="-1" aria-selected="false" data-value="4">4 Guests</li>
+                </ul>
+                <input type="hidden" name="guests" value="">
+              </div>
+            </div>
+
+          </div>
+
+          <div class="booking-form__footer">
+            <label class="consent">
+              <span class="consent__control">
+                <input class="consent__input" type="checkbox" name="consent" required>
+                <span class="consent__box" aria-hidden="true"></span>
+              </span>
+              <span class="consent__text">I agree to Aurevia Hotel using my details to respond to this enquiry. This request does not complete a reservation.</span>
+            </label>
+
+            <button class="btn btn--submit" type="submit">
+              Send booking enquires
+              <span class="btn__arrow" aria-hidden="true"></span>
+            </button>
+          </div>
+        </form>
+
+        <p class="booking__caption">Tell us what you need, explore accommodation options that suit your preferences and budget, and let our team help you plan a comfortable stay at Aurevia Hote</p>
+      </section>
+    </main>
+
+  </div>
+
+  <script src="script.js"></script>
 
 </body>
 </html>
