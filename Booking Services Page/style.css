@@ -37,6 +37,65 @@ a { color: inherit; text-decoration: none; }
 ul { margin: 0; padding: 0; list-style: none; }
 h1, h2, p { margin: 0; }
 
+/* NAVIGATION */
+
+header {
+    background: var(--dark);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 8%;
+    background-color: #5c2008;
+}
+
+.logo {
+    color: var(--gold);
+    text-decoration: none;
+    font-size: 25px;
+    font-weight: bold;
+    letter-spacing: 3px;
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+    gap: 35px;
+}
+
+.nav-links a {
+    color: white;
+    text-decoration: none;
+    font-size: 18px;
+    transition: 0.3s;
+    font-weight: bold;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+.nav-links a:hover {
+    color: var(--gold);
+}
+
+.nav-book {
+    background: var(--gold);
+    color: white;
+    padding: 12px 23px;
+    text-decoration: none;
+    border-radius: 3px;
+    font-weight: 20px;
+
+}
+
+.nav-book a:hover{
+    background: black;
+    color: #D7B9AA;
+}
+
 /* ---------- Header ---------- */
 
 .site-header {
