@@ -86,9 +86,7 @@ input {
   width: calc(100% - 72px);
   height: 1px;
   margin: 3px 36px 1px;
-}
-
-/* NAVIGATION */
+}/* NAVIGATION */
 
 header {
     background: var(--dark);
@@ -141,6 +139,12 @@ header {
     font-weight: 20px;
 
 }
+
+.nav-book a:hover{
+    background: black;
+    color: #D7B9AA;
+}
+
 
 /* Logo */
 .logo {
@@ -354,6 +358,38 @@ header {
   line-height: normal;
   color: var(--text-dark);
 }
+
+
+/* ---------- Date fields ---------- */
+
+/* Turn the icon into a clean, clickable button */
+.icon--calendar {
+  padding: 0;
+  border: 0;
+  background: none;
+  cursor: pointer;
+}
+
+.icon--calendar:focus-visible {
+  outline: 2px solid var(--primary-color);
+  outline-offset: 2px;
+  border-radius: 4px;
+}
+
+/* Hide the browser's own calendar icon so only your Figma icon shows */
+.control__input[type="date"]::-webkit-calendar-picker-indicator {
+  display: none;
+}
+
+.control__input[type="date"] {
+  cursor: pointer;
+}
+
+/* Grey "dd/mm/yyyy" text until a date is chosen, like the placeholder in the design */
+.control__input[type="date"]:not(.has-value) {
+  color: var(--inactive-text);
+}
+
 
 /* Input / select control */
 .control {

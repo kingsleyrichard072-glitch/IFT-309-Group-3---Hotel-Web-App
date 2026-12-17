@@ -8,7 +8,6 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,300;0,400;0,700;1,300;1,400&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="bookings.css">
-  <link rel="stylesheet" href="bookings.js">
 </head>
 <body>
 
@@ -77,20 +76,24 @@
             </div>
 
             <div class="field">
-              <label class="field__label" for="arrival">Arrival Date</label>
-              <div class="control">
-                <input class="control__input" id="arrival" name="arrivalDate" type="text" placeholder="dd/mm/yyyy" inputmode="numeric">
-                <span class="icon icon--calendar" aria-hidden="true"><img src="assets/icon-calendar.svg" alt=""></span>
-              </div>
-            </div>
+  <label class="field__label" for="arrival">Arrival Date</label>
+  <div class="control">
+    <input class="control__input" id="arrival" name="arrivalDate" type="date" required>
+    <button class="icon icon--calendar" type="button" data-date-trigger="arrival" aria-label="Choose arrival date">
+      <img src="assets/icon-calendar.png" alt="">
+    </button>
+  </div>
+</div>
 
-            <div class="field">
-              <label class="field__label" for="departure">Departure Date</label>
-              <div class="control">
-                <input class="control__input" id="departure" name="departureDate" type="text" placeholder="dd/mm/yyyy" inputmode="numeric">
-                <span class="icon icon--calendar" aria-hidden="true"><img src="assets/icon-calendar.svg" alt=""></span>
-              </div>
-            </div>
+<div class="field">
+  <label class="field__label" for="departure">Departure Date</label>
+  <div class="control">
+    <input class="control__input" id="departure" name="departureDate" type="date" required>
+    <button class="icon icon--calendar" type="button" data-date-trigger="departure" aria-label="Choose departure date">
+      <img src="assets/icon-calendar.png" alt="">
+    </button>
+  </div>
+</div>
 
             <div class="field">
               <span class="field__label" id="room-type-label">Room Type</span>
@@ -111,13 +114,13 @@
                 <label class="room">
                   <input class="room__input" type="radio" name="roomType" value="king-suite-3">
                   <span class="room__media"><span class="room__crop"><img src="assets/room-3.png" alt=""></span></span>
-                  <span class="room__name">King Suite</span>
+                  <span class="room__name">Aurevia Dulex</span>
                 </label>
 
                 <label class="room">
                   <input class="room__input" type="radio" name="roomType" value="king-suite-4">
                   <span class="room__media"><span class="room__crop"><img src="assets/room-4.png" alt=""></span></span>
-                  <span class="room__name">King Suite</span>
+                  <span class="room__name">Aurevia Classic</span>
                 </label>
 
               </div>
@@ -128,7 +131,7 @@
               <div class="select" data-select>
                 <button class="control select__control" type="button" aria-haspopup="listbox" aria-expanded="false" aria-labelledby="guests-label guests-value">
                   <span class="select__value" id="guests-value">Number of guests</span>
-                  <span class="icon icon--dropdown" aria-hidden="true"><img src="assets/icon-dropdown.svg" alt=""></span>
+                  <span class="icon icon--dropdown" aria-hidden="true"><img src="assets/icon-dropdown.png" alt=""></span>
                 </button>
                 <ul class="select__list" role="listbox" aria-labelledby="guests-label" hidden>
                   <li class="select__option" role="option" tabindex="-1" aria-selected="false" data-value="1">1 Guests</li>
@@ -164,7 +167,7 @@
 
   </div>
 
-  <script src="script.js"></script>
+  <script src="booking.js"></script>
 
 </body>
 </html>
