@@ -19,6 +19,7 @@
   --check-border: #49454f;
 
   --font: "Inter", sans-serif;
+  --font-accent: "Cormorant Garamond", Georgia, serif;
 }
 
 /* ---------- Base ---------- */
@@ -270,10 +271,12 @@ header {
   font-weight: 600;
   line-height: normal;
 }
-
 .intro__title em {
+  font-family: var(--font-accent);
   font-style: italic;
-  font-weight: 400;
+  font-weight: 500;
+  font-size: 1.12em;
+  letter-spacing: 0.01em;
 }
 
 .intro__text {
@@ -746,4 +749,13 @@ header {
   .booking__caption {
     padding: 24px 0 32px;
   }
+}
+
+/* ---------- Luxury highlight text ---------- */
+.highlight {
+  font-family: var(--font-accent);
+  font-style: italic;
+  font-weight: 500;
+  letter-spacing: 0.01em;
+  font-size: 1.12em; /* Cormorant looks smaller than Inter at the same size, so this evens it out */
 }

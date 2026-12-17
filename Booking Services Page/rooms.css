@@ -1,5 +1,6 @@
 /* GENERAL STYLING */
 
+
 * {
     margin: 0;
     padding: 0;
@@ -8,7 +9,7 @@
 }
 
 body {
-    font-family: Arial, sans-serif;
+    font-family: var(--font);
     color: #292929;
     background: #F3EFE8;
     line-height: 1.6;
@@ -19,6 +20,9 @@ body {
     --dark: #171717;
     --cream: #f8f5ef;
     --white: #ffffff;
+
+    --font: "Inter", sans-serif;
+    --font-accent: "Cormorant Garamond", Georgia, serif;
 }
 
 
