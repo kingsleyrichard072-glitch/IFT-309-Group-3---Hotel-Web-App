@@ -1,0 +1,379 @@
+/* GENERAL SETTINGS */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    background: #F3EFE8;
+    color: #242424;
+    line-height: 1.7;
+}
+
+a {
+    text-decoration: none;
+}
+
+
+/* NAVIGATION BAR */
+
+.navbar {
+    background: #242424;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 22px 7%;
+    flex-wrap: wrap;
+}
+
+.logo {
+    color: #D7B9AA;
+    font-size: 25px;
+    font-weight: 700;
+    letter-spacing: 4px;
+}
+
+.navbar nav {
+    display: flex;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+.navbar nav a {
+    color: white;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.navbar nav a:hover,
+.navbar nav a.active {
+    color: #D7B9AA;
+}
+
+.book-btn {
+    background: #5C2008;
+    color: white;
+    padding: 12px 22px;
+    border-radius: 3px;
+}
+
+
+/* HERO SECTION */
+
+.contact-hero {
+    min-height: 380px;
+    background:
+        linear-gradient(rgba(0,0,0,0.55), rgba(0,0,0,0.55)),
+        url('assets/hotel-contact.jpg');
+
+    background-size: cover;
+    background-position: center;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: white;
+    padding: 50px 20px;
+}
+
+.hero-content {
+    max-width: 700px;
+}
+
+.hero-content > p:first-child {
+    color: #D7B9AA;
+    letter-spacing: 4px;
+    font-size: 12px;
+}
+
+.hero-content h1 {
+    font-size: 55px;
+    margin: 15px 0;
+}
+
+.hero-content p:last-child {
+    font-size: 15px;
+}
+
+
+/* INTRODUCTION */
+
+.contact-intro {
+    text-align: center;
+    padding: 80px 20px 40px;
+    max-width: 750px;
+    margin: auto;
+}
+
+.small-heading {
+    color: #5C2008;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 3px;
+}
+
+.contact-intro h2,
+.location-text h2,
+.checkin-section h2,
+.faq-section h2 {
+    font-size: 32px;
+    margin: 12px 0;
+    color: #242424;
+}
+
+.contact-intro p:last-child {
+    color: #666;
+}
+
+
+/* CONTACT INFORMATION CARDS */
+
+.contact-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    padding: 30px 7% 80px;
+}
+
+.contact-card {
+    background: white;
+    padding: 35px 20px;
+    text-align: center;
+    border-radius: 5px;
+    border-bottom: 3px solid #5C2008;
+    transition: 0.3s;
+}
+
+.contact-card:hover {
+    transform: translateY(-5px);
+}
+
+.icon {
+    font-size: 35px;
+    color: #5C2008;
+    margin-bottom: 12px;
+}
+
+.contact-card h3 {
+    margin-bottom: 10px;
+}
+
+.contact-card p {
+    color: #777;
+    font-size: 14px;
+}
+
+.contact-card a,
+.contact-card span {
+    display: inline-block;
+    margin-top: 12px;
+    color: #5C2008;
+    font-weight: 600;
+    font-size: 14px;
+}
+
+
+/* LOCATION SECTION */
+
+.location-section {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+    padding: 70px 7%;
+    background: white;
+    align-items: center;
+}
+
+.location-text p {
+    margin: 15px 0;
+    color: #666;
+}
+
+.map-btn {
+    display: inline-block;
+    background: #5C2008;
+    color: white;
+    padding: 13px 25px;
+    margin-top: 15px;
+    border-radius: 3px;
+}
+
+.map-placeholder {
+    background: #D7B9AA;
+    min-height: 280px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #5C2008;
+    font-weight: 700;
+}
+
+
+/* CHECK-IN SECTION */
+
+.checkin-section {
+    padding: 80px 7%;
+    text-align: center;
+}
+
+.checkin-container {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+    max-width: 750px;
+    margin: 35px auto;
+}
+
+.checkin-card {
+    background: white;
+    padding: 30px;
+    border-radius: 5px;
+}
+
+.checkin-card h3 {
+    color: #5C2008;
+    margin-bottom: 10px;
+}
+
+.note {
+    color: #777;
+    font-size: 13px;
+}
+
+
+/* FAQ SECTION */
+
+.faq-section {
+    background: white;
+    padding: 80px 7%;
+    text-align: center;
+}
+
+.faq-item {
+    max-width: 800px;
+    margin: 20px auto;
+    padding: 22px;
+    text-align: left;
+    border-bottom: 1px solid #ddd;
+}
+
+.faq-item h3 {
+    color: #5C2008;
+    margin-bottom: 8px;
+}
+
+.faq-item p {
+    color: #666;
+    font-size: 14px;
+}
+
+
+/* BOOKING CTA */
+
+.booking-cta {
+    background: #5C2008;
+    color: white;
+    text-align: center;
+    padding: 75px 20px;
+}
+
+.booking-cta h2 {
+    font-size: 32px;
+    margin-bottom: 12px;
+}
+
+.booking-cta p {
+    margin-bottom: 25px;
+}
+
+.booking-cta a {
+    display: inline-block;
+    background: #F3EFE8;
+    color: #5C2008;
+    padding: 14px 25px;
+    font-weight: 700;
+    border-radius: 3px;
+}
+
+
+/* FOOTER */
+
+.footer {
+    background: #242424;
+    color: white;
+    text-align: center;
+    padding: 50px 20px 25px;
+}
+
+.footer h2 {
+    color: #D7B9AA;
+    letter-spacing: 3px;
+    margin-bottom: 12px;
+}
+
+.footer-links {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+    margin: 25px 0;
+}
+
+.footer-links a {
+    color: white;
+    font-size: 13px;
+}
+
+.copyright {
+    color: #aaa;
+    font-size: 12px;
+    margin-top: 25px;
+}
+
+
+/* MOBILE RESPONSIVENESS */
+
+@media (max-width: 768px) {
+
+    .navbar {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .navbar nav {
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .hero-content h1 {
+        font-size: 38px;
+    }
+
+    .contact-container {
+        grid-template-columns: 1fr;
+    }
+
+    .location-section {
+        grid-template-columns: 1fr;
+    }
+
+    .checkin-container {
+        grid-template-columns: 1fr;
+    }
+
+    .contact-intro h2,
+    .location-text h2,
+    .checkin-section h2,
+    .faq-section h2 {
+        font-size: 25px;
+    }
+
+    .booking-cta h2 {
+        font-size: 26px;
+    }
+}
