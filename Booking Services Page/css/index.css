@@ -19,6 +19,9 @@ background: rgba(0, 0, 0, 0.555);
   color: var(--primary);
 }
 
+.eyebrow {
+  color: var(--cream);
+}
 /* ROOMS SECTION */
 
 .rooms-section {
@@ -104,4 +107,84 @@ background: rgba(0, 0, 0, 0.555);
 .book-button:hover {
     background: black;
     color: #D7B9AA;
+}
+
+
+/* SERVICES SECTION */
+
+.services-section {
+    padding: 90px 8%;
+    background: var(--cream);
+}
+
+.services-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.service-card {
+    background: white;
+    overflow: hidden;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.05);
+    transition: 0.3s;
+}
+
+.service-card:hover {
+    transform: translateY(-6px);
+}
+
+.service-card img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+}
+
+.service-info {
+    padding: 25px;
+}
+
+.service-info h3 {
+    font-family: Georgia, serif;
+    font-size: 21px;
+    margin-bottom: 10px;
+}
+
+.service-info p {
+    color: #777;
+    font-size: 14px;
+}
+
+/* Gallery Display */
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);  
+  gap: 32px;                               
+  width: min(1400px, 100%);                
+  margin: 0 auto;
+  padding: 40px 24px;
+}
+.gallery-item {
+  aspect-ratio: 3 / 4;                     
+  border-radius: 28px;                    
+  overflow: hidden;
+  background: #f0f0f0;
+  box-shadow: 0 14px 40px rgba(0, 0, 0, 0.14);
+  transition: transform 0.35s ease, box-shadow 0.35s ease;
+}
+.gallery-item:hover {
+  transform: translateY(-8px);            
+  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.22);
+}
+
+.gallery-item img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.5s ease;
+}
+
+.gallery-item:hover img {
+  transform: scale(1.07);                  
 }
