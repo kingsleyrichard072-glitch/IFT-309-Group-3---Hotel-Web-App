@@ -153,6 +153,10 @@ header {
     background: black;
     color: #D7B9AA;
 }
+.nav-cta:hover {
+  background-color: #ffffff;   /* or: white */
+  color: var(--primary);
+}
 
 
 /* Logo */

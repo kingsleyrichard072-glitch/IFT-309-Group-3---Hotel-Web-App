@@ -240,3 +240,7 @@
     width: 100%;
   }
 }
+.nav-cta:hover {
+  background-color: #ffffff;   /* or: white */
+  color: var(--primary);
+}
