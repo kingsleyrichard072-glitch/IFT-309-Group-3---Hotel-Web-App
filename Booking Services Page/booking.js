@@ -129,12 +129,3 @@ if (arrival && departure) {
   });
 }
 
-
-// The design has no backend or confirmation state yet, so the form doesn't navigate anywhere.
-// Replace this with your real submit handler.
-var form = document.getElementById("enquiry-form");
-if (form) {
-  form.addEventListener("submit", function (e) {
-    e.preventDefault();
-  });
-}
